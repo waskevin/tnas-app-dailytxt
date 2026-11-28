@@ -4,3 +4,10 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      SECRET_TOKEN: ${SECRET_TOKEN:-change-this-secret-token}
+      ALLOW_REGISTRATION: ${ALLOW_REGISTRATION:-true}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-change-this-admin-password}
+    ports:
+      - "10044:80"
+    volumes:
+      - ./data:/data
