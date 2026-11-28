@@ -1,0 +1,13 @@
+{
+  "name": "DailyTxT",
+  "source": "https://github.com/PhiTux/DailyTxT",
+  "docker_image": "phitux/dailytxt:2.6.4",
+  "version": "2.6.4",
+  "repository": "https://github.com/waskevin/tnas-app-dailytxt",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "DailyTxT container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
