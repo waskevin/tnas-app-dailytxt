@@ -4,7 +4,7 @@ TOS 应用仓库说明：DailyTxT 的容器化部署与应用中心打包准备�
 
 ## 应用简介
 
-DailyTxT 是一个可在自有 NAS 上运行的容器应用。
+DailyTxT 是一个加密日记/日志 Web 应用，支持文件上传、Markdown、标签、搜索、多用户和导出。
 
 - 上游项目：https://github.com/PhiTux/DailyTxT
 - Docker 镜像：phitux/dailytxt:2.6.4
@@ -25,7 +25,7 @@ DailyTxT 是一个可在自有 NAS 上运行的容器应用。
 docker run -d --name dailytxt --restart unless-stopped -e TZ=Asia/Shanghai phitux/dailytxt:2.6.4
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 Docker Compose 使用容器端口 80、`SECRET_TOKEN`、管理员密码和 `/data` 持久化目录；本 TOS 包映射宿主端口 10044，并通过环境变量注入密钥和初始密码。
 
 ## 配置与数据
 
