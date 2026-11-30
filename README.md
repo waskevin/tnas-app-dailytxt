@@ -45,7 +45,6 @@ docker run -d --name dailytxt --restart unless-stopped -e TZ=Asia/Shanghai phitu
 - 上游：https://github.com/PhiTux/DailyTxT
 - 镜像：https://hub.docker.com/r/phitux/dailytxt
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
